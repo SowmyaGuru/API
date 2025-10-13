@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Video Trimmer Tool</title>
+</head>
+<body>
+    <h2>Trim Your Video</h2>
+    <form action="/trim" method="post" enctype="multipart/form-data">
+        <label>Select Video:</label><br>
+        <input type="file" name="file" accept="video/*" required><br><br>
+
+        <label>Start Time (e.g., 00:00:10):</label><br>
+        <input type="text" name="start_time" required><br><br>
+
+        <label>End Time (e.g., 00:00:45):</label><br>
+        <input type="text" name="end_time" required><br><br>
+
+        <button type="submit">Trim Video</button>
+    </form>
+</body>
+</html>
